@@ -62,7 +62,7 @@ const celulares = [
       camara: "48 MP Pro",
       bateria: "Carga rápida USB-C",
       precio: "S/ 4,499",
-      stock: "Stock limitado"
+      stock: "Disponible"
     },
     {
       id: 6,
