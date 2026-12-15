@@ -1,0 +1,10 @@
+# Archivos temporales y del sistema operativo
+.DS_Store
+Thumbs.db
+*.log
+
+# Carpetas si en el futuro se instalan dependencias
+node_modules/
+dist/
+_site/
+.jekyll-cache/

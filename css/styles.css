@@ -1,0 +1,211 @@
+:root {
+    --fondo: #f4f6f9;
+    --superficie: #ffffff;
+    --texto: #18202c;
+    --texto-secundario: #526071;
+    --primario: #1d4ed8;
+    --primario-oscuro: #1e40af;
+    --borde: #dce3ec;
+    --acento-suave: #eff6ff;
+    --sombra: 0 6px 20px rgba(15, 23, 42, 0.06);
+    --radio: 12px;
+  }
+  
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.5;
+  }
+  
+  .contenedor {
+    width: min(1120px, 92%);
+    margin: 0 auto;
+  }
+  
+  .encabezado {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #ffffff;
+    padding: 2.5rem 0;
+  }
+  
+  .encabezado-contenido {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  
+  .etiqueta {
+    display: inline-block;
+    font-size: 0.78rem;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 0.6rem;
+  }
+  
+  .encabezado h1 {
+    font-size: 2rem;
+    margin-bottom: 0.35rem;
+  }
+  
+  .subtitulo {
+    color: #cbd5e1;
+    font-size: 0.98rem;
+  }
+  
+  .buscador-caja {
+    flex: 1 1 280px;
+    max-width: 380px;
+  }
+  
+  .buscador-caja input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radio);
+    border: none;
+    font-size: 0.95rem;
+    color: var(--texto);
+  }
+  
+  .principal {
+    padding: 2rem 0 3.5rem;
+  }
+  
+  .barra-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+  }
+  
+  .grupo-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .filtro-btn {
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--borde);
+    background: var(--superficie);
+    color: var(--texto);
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .filtro-btn:hover {
+    border-color: var(--primario);
+    color: var(--primario);
+  }
+  
+  .filtro-btn.activo {
+    background: var(--primario);
+    border-color: var(--primario);
+    color: #ffffff;
+  }
+  
+  .contador-resultados {
+    font-size: 0.9rem;
+    color: var(--texto-secundario);
+  }
+  
+  .grilla-celulares {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.4rem;
+  }
+  
+  .tarjeta-celular {
+    background: var(--superficie);
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    padding: 1.3rem;
+    box-shadow: var(--sombra);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  
+  .insignia-gama {
+    align-self: flex-start;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    background: var(--acento-suave);
+    color: var(--primario-oscuro);
+  }
+  
+  .tarjeta-celular h2 {
+    font-size: 1.15rem;
+    margin-top: 0.4rem;
+  }
+  
+  .marca-texto {
+    font-size: 0.85rem;
+    color: var(--texto-secundario);
+    margin-bottom: 0.5rem;
+  }
+  
+  .especificaciones {
+    list-style: none;
+    font-size: 0.88rem;
+    color: var(--texto-secundario);
+    display: grid;
+    gap: 0.3rem;
+  }
+  
+  .especificaciones strong {
+    color: var(--texto);
+  }
+  
+  .pie-tarjeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--borde);
+  }
+  
+  .precio {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--primario-oscuro);
+  }
+  
+  .estado-stock {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #15803d;
+  }
+  
+  .pie-pagina {
+    background: var(--superficie);
+    border-top: 1px solid var(--borde);
+    padding: 1.5rem 0;
+    font-size: 0.88rem;
+    color: var(--texto-secundario);
+  }
+  
+  .pie-contenido {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
