@@ -209,3 +209,14 @@
     justify-content: space-between;
     gap: 0.75rem;
   }
+  .imagen-celular {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background-color: #f8fafc;
+  border-radius: 8px;
+  padding: 0.5rem;
+  margin-bottom: 0.85rem;
+  }
+
