@@ -3,50 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nexus Móvil | Catálogo y Comparativa de Celulares</title>
-  <link rel="stylesheet" href="css/styles.css" />
+  <title>Nexus Móvil — Catálogo de Celulares</title>
+  <link rel="stylesheet" href="CSS/styles.css" />
 </head>
 <body>
-  <header class="encabezado">
-    <div class="contenedor encabezado-contenido">
-      <div>
-        <span class="etiqueta">Proyecto Final · Buenas Prácticas de Mantenimiento</span>
-        <h1>Nexus Móvil</h1>
-        <p class="subtitulo">Catálogo estático de smartphones, especificaciones y comparativa por gama</p>
-      </div>
-      <div class="buscador-caja">
-        <input
-          type="search"
-          id="buscador-celulares"
-          placeholder="Buscar modelo o marca (ej. Samsung, Xiaomi, Pixel)..."
-          aria-label="Buscar celular"
-        />
-      </div>
-    </div>
+  <header class="header">
+    <h1>Nexus Móvil</h1>
+    <p>Catálogo de smartphones y equipos disponibles</p>
   </header>
 
-  <main class="contenedor principal">
-    <section class="barra-filtros" aria-label="Filtros del catálogo">
-      <div class="grupo-botones" id="filtros-gama">
-        <button class="filtro-btn activo" data-gama="todos">Todos</button>
-        <button class="filtro-btn" data-gama="gama-alta">Gama Alta</button>
-        <button class="filtro-btn" data-gama="gama-media">Gama Media</button>
-        <button class="filtro-btn" data-gama="economico">Económicos</button>
-      </div>
-      <p class="contador-resultados" id="contador-modelos">Mostrando modelos...</p>
+  <main class="container">
+    <section class="controls">
+      <input
+        type="search"
+        id="buscador"
+        placeholder="Buscar modelo, marca o cámara..."
+        aria-label="Buscar modelo"
+      />
+      <select id="filtro-gama" aria-label="Filtrar por gama">
+        <option value="todas">Todas las gamas</option>
+        <option value="alta">Gama alta</option>
+        <option value="media">Gama media</option>
+        <option value="entrada">Gama de entrada</option>
+      </select>
     </section>
 
-    <section class="grilla-celulares" id="grilla-celulares" aria-live="polite">
-      <!-- Las tarjetas de celulares se renderizan desde js/app.js -->
-    </section>
+    <section id="catalogo" class="grid" aria-live="polite"></section>
   </main>
-
-  <footer class="pie-pagina">
-    <div class="contenedor pie-contenido">
-      <p><strong>Nexus Móvil</strong> · Sitio estático HTML5 + CSS3 + JS desplegado en GitHub Pages.</p>
-      <p>Mantenimiento de Sistemas de Información · IESTP José Antonio Encinas - Puno.</p>
-    </div>
-  </footer>
 
   <script src="js/app.js"></script>
 </body>
