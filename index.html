@@ -7,29 +7,46 @@
   <link rel="stylesheet" href="CSS/styles.css" />
 </head>
 <body>
-  <header class="header">
-    <h1>Nexus Móvil</h1>
-    <p>Catálogo de smartphones y equipos disponibles</p>
+  <header class="encabezado">
+    <div class="contenedor encabezado-contenido">
+      <div>
+        <span class="etiqueta">Catálogo en línea</span>
+        <h1>Nexus Móvil</h1>
+        <p class="subtitulo">Catálogo de smartphones y equipos disponibles</p>
+      </div>
+      <div class="buscador-caja">
+        <input
+          type="search"
+          id="buscador-celulares"
+          placeholder="Buscar modelo, marca o memoria..."
+          aria-label="Buscar modelo"
+        />
+      </div>
+    </div>
   </header>
 
-  <main class="container">
-    <section class="controls">
-      <input
-        type="search"
-        id="buscador"
-        placeholder="Buscar modelo, marca o cámara..."
-        aria-label="Buscar modelo"
-      />
-      <select id="filtro-gama" aria-label="Filtrar por gama">
-        <option value="todas">Todas las gamas</option>
-        <option value="alta">Gama alta</option>
-        <option value="media">Gama media</option>
-        <option value="entrada">Gama de entrada</option>
-      </select>
-    </section>
+  <main class="principal">
+    <div class="contenedor">
+      <div class="barra-filtros">
+        <div class="grupo-botones">
+          <button type="button" class="filtro-btn activo" data-gama="todos">Todos</button>
+          <button type="button" class="filtro-btn" data-gama="gama-alta">Gama Alta</button>
+          <button type="button" class="filtro-btn" data-gama="gama-media">Gama Media</button>
+          <button type="button" class="filtro-btn" data-gama="economico">Económico</button>
+        </div>
+        <span id="contador-modelos" class="contador-resultados"></span>
+      </div>
 
-    <section id="catalogo" class="grid" aria-live="polite"></section>
+      <section id="grilla-celulares" class="grilla-celulares" aria-live="polite"></section>
+    </div>
   </main>
+
+  <footer class="pie-pagina">
+    <div class="contenedor pie-contenido">
+      <span>Nexus Móvil</span>
+      <span>Equipos sujetos a disponibilidad</span>
+    </div>
+  </footer>
 
   <script src="js/app.js"></script>
 </body>
