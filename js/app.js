@@ -5,6 +5,7 @@ const celulares = [
       marca: "Samsung",
       gama: "gama-alta",
       gamaLabel: "Gama Alta",
+      imagen: "galaxy-s24-ultra.jpg",
       pantalla: '6.8" AMOLED 120Hz',
       ramAlmacenamiento: "12 GB RAM · 256 GB",
       camara: "200 MP Principal",
@@ -18,6 +19,7 @@ const celulares = [
       marca: "Xiaomi",
       gama: "gama-media",
       gamaLabel: "Gama Media",
+      imagen: "redmi-note-13-pro.jpeg",
       pantalla: '6.67" AMOLED 120Hz',
       ramAlmacenamiento: "8 GB RAM · 256 GB",
       camara: "200 MP OIS",
@@ -31,6 +33,7 @@ const celulares = [
       marca: "Google",
       gama: "gama-media",
       gamaLabel: "Gama Media",
+      imagen: "pixel-8a.jpeg",
       pantalla: '6.1" OLED 120Hz',
       ramAlmacenamiento: "8 GB RAM · 128 GB",
       camara: "64 MP Dual",
@@ -44,6 +47,7 @@ const celulares = [
       marca: "Motorola",
       gama: "economico",
       gamaLabel: "Económico",
+      imagen: "moto-g54.jpeg",
       pantalla: '6.5" FHD+ 120Hz',
       ramAlmacenamiento: "8 GB RAM · 256 GB",
       camara: "50 MP OIS",
@@ -57,6 +61,7 @@ const celulares = [
       marca: "Apple",
       gama: "gama-alta",
       gamaLabel: "Gama Alta",
+      imagen: "iphone-15-pro.jpeg",
       pantalla: '6.1" Super Retina XDR',
       ramAlmacenamiento: "8 GB RAM · 128 GB",
       camara: "48 MP Pro",
@@ -70,6 +75,7 @@ const celulares = [
       marca: "Samsung",
       gama: "economico",
       gamaLabel: "Económico",
+      imagen: "galaxy-a15.jpeg",  
       pantalla: '6.5" Super AMOLED 90Hz',
       ramAlmacenamiento: "4 GB RAM · 128 GB",
       camara: "50 MP Triple",
@@ -112,6 +118,11 @@ const celulares = [
         (cel) => `
         <article class="tarjeta-celular">
           <div>
+            <img
+              src="${cel.imagen}"
+              alt="${cel.nombre}"
+              class="imagen-celular"
+              loading="lazy"
             <span class="insignia-gama">${cel.gamaLabel}</span>
             <h2>${cel.nombre}</h2>
             <p class="marca-texto">Marca: ${cel.marca}</p>
