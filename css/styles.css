@@ -219,4 +219,35 @@
   padding: 0.5rem;
   margin-bottom: 0.85rem;
   }
+  .acciones-contacto {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.btn-contacto {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.5rem 0.65rem;
+  border-radius: 6px;
+  transition: opacity 0.2s ease;
+}
+
+.btn-contacto:hover {
+  opacity: 0.9;
+}
+
+.btn-whatsapp {
+  background-color: #16a34a;
+  color: #ffffff;
+}
+
+.btn-correo {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
 
