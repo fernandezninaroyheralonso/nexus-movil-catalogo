@@ -137,6 +137,24 @@ const celulares = [
             <span class="precio">${cel.precio}</span>
             <span class="estado-stock">${cel.stock}</span>
           </div>
+        <div class="acciones-contacto">
+          <a
+            href="https://wa.me/51945552717?text=${encodeURIComponent(`Hola Nexus Móvil, me interesa el ${cel.nombre} (${cel.precio})`)}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-contacto btn-whatsapp"
+          >
+            WhatsApp
+          </a>
+          <a
+            href="mailto:alonso.valentier@gmail.com?subject=${encodeURIComponent(`Consulta: ${cel.nombre}`)}&body=${encodeURIComponent(`Hola, quisiera información sobre el ${cel.nombre} (${cel.precio}).`)}"
+            class="btn-contacto btn-correo"
+          >
+            Correo
+          </a>
+        </div>
+
+          
         </article>
       `
       )
