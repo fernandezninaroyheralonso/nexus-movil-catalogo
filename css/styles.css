@@ -250,4 +250,12 @@
   color: #ffffff;
 }
 
-
+.banner-navidad {
+  background: linear-gradient(90deg, #b91c1c, #15803d);
+  color: #ffffff;
+  text-align: center;
+  padding: 12px 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.4px;
+}
